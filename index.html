@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список для чтения</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Мой список для чтения</h1>
+
+    <div class="input-group">
+        <input type="text" id="title-input" placeholder="Введите название книги...">
+        <button id="add-btn">Добавить</button>
+    </div>
+
+    <div class="filters">
+        <button class="filter-btn" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="to_read">К прочтению</button>
+        <button class="filter-btn" data-filter="read">Прочитано</button>
+    </div>
+
+    <div id="list"></div>
+    <div id="empty-msg" class="empty-message" style="display: none;"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
