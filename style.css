@@ -1,4 +1,4 @@
-/* Простые стили для новичка */
+
 body {
     font-family: Arial, sans-serif;
     max-width: 600px;
@@ -11,7 +11,7 @@ h1 {
     text-align: center;
 }
 
-/* Группа ввода */
+
 .input-group {
     display: flex;
     gap: 10px;
@@ -19,25 +19,28 @@ h1 {
 }
 
 input[type="text"] {
+    background: #DCDCDC;
     flex: 1;
     padding: 8px;
     font-size: 16px;
+    border: none;
+    border-radius: 4px;
 }
 
 button {
     padding: 8px 15px;
     cursor: pointer;
-    background-color: #007bff;
-    color: white;
+    background-color: #ff873c;
+    color: black;
     border: none;
     border-radius: 4px;
 }
 
 button:hover {
-    background-color: #0056b3;
+    background-color: #D3D3D3;
 }
 
-/* Стили для фильтров */
+
 .filters {
     display: flex;
     gap: 10px;
@@ -49,23 +52,22 @@ button:hover {
     color: #333;
 }
 
-/* Выделение активного фильтра */
+
 .filter-btn.active {
-    background-color: #28a745;
-    color: white;
+    background-color: #ff873c;
+    color: black;
     font-weight: bold;
 }
 
-/* Стили для списка */
+
 .item {
-    background: white;
+    background: #DCDCDC;
     padding: 10px;
     margin-bottom: 10px;
     border-radius: 4px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
 }
 
 .item-title {
@@ -85,14 +87,14 @@ button:hover {
 }
 
 .delete-btn {
-    background-color: #dc3545;
+    background-color: #D3D3D3;
 }
 
 .delete-btn:hover {
-    background-color: #c82333;
+    background-color: #696969;
 }
 
-/* Сообщение о пустом списке */
+
 .empty-message {
     text-align: center;
     color: #666;
